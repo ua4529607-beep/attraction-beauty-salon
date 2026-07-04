@@ -1,0 +1,6 @@
+{
+  "name": "Attraction Beauty Saloon North Karachi",
+  "description": "Premium luxury website for Attraction Beauty Saloon, located in North Karachi, Karachi. Featuring bridal makeup, custom hair colors and highlights, Hydra Facials, and advanced beauty treatments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
